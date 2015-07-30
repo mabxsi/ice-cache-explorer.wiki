@@ -1,13 +1,10 @@
 ## Requirements
 These items are required by ICE Explorer and need to be installed first:
 
-[PyOpenGL](http://sourceforge.net/projects/pyopengl/)
-
-[PyQt](http://www.riverbankcomputing.co.uk/software/pyqt/download)
-
-[NumPy](http://sourceforge.net/projects/numpy/files/) 
-
-[H5py](https://code.google.com/p/h5py/downloads/list)
+* [PyOpenGL](http://sourceforge.net/projects/pyopengl/)
+* [PyQt](http://www.riverbankcomputing.co.uk/software/pyqt/download)
+* [NumPy](http://sourceforge.net/projects/numpy/files/) 
+* [H5py](https://code.google.com/p/h5py/downloads/list)
 
 Note: to avoid compiling these modules you can download the [precompiled](http://www.lfd.uci.edu/~gohlke/pythonlibs/) versions.
 
@@ -20,23 +17,23 @@ python main.py
 
 ##Loading ICECache Data
 You can either load a folder containing a sequence of .icecache or .siH5 files (HDF5 format):
- * File | Load Cache Folder ... 
+* File | Load Cache Folder ... 
 
 Or one or multiple .icecache/.siH5 files. 
- * File | Load Cache File ... 
+* File | Load Cache File ... 
 
 ##Drag and Drop
 .icecache/.siH5 file(s) or folder can also be drag and dropped on the 3D view as an alternative for loading files.
 
 ##Export To Text
 Cache files can be exported to ascii files:
- * File | Export Folder to Text ...
- * File | Export Caches to Text ...
+* File | Export Folder to Text ...
+* File | Export Caches to Text ...
 
 ##Export To .siH5
 Cache files can be exported to HDF5 file format (.siH5):
- * File | Export Folder to SIH5 ...
- * File | Export Caches to SIH5 ...
+* File | Export Folder to SIH5 ...
+* File | Export Caches to SIH5 ...
 
 note: The target folder defaults to 'c:\temp' or \var\tmp on linux. The default can be changed from the Preferences dialog (Edit|Preferences)
 
@@ -55,14 +52,14 @@ The Browser window contains a tree widget for listing loaded files information. 
 The play back window allows you to animate a sequence of cache files. 
 
 ## Controls
- * > Play a sequence. Releasing the button stops the sequence.
- * >. Play one frame forward.
- * .< Play one frame backward.
- * >| Move the playback cursor to end.
- * |< Move the playback cursor to start.
- * @ When the repeat button is pressed, the sequence can be played continously.
- * edit fields: start and end cache number can be specified.
- * Cursor: Move the cursor to scroll through cache files.
+* > Play a sequence. Releasing the button stops the sequence.
+* >. Play one frame forward.
+* .< Play one frame backward.
+* >| Move the playback cursor to end.
+* |< Move the playback cursor to start.
+* @ When the repeat button is pressed, the sequence can be played continously.
+* edit fields: start and end cache number can be specified.
+* Cursor: Move the cursor to scroll through cache files.
 
 ##Preferences
 This dialog is used for setting default values. The default export folder and number of processes is currently supported. More preferences are planned in a future release.
